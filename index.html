@@ -1,0 +1,82 @@
+!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>German Section 2 - Audio</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial; padding: 14px; }
+    .row { display:flex; gap:10px; align-items:center; padding:8px 0; border-bottom:1px solid #eee; }
+    .de { font-weight:600; min-width: 260px; }
+    .ar { color:#444; flex:1; }
+    button { cursor:pointer; border:1px solid #ccc; background:#fff; padding:6px 10px; border-radius:8px; }
+    button:hover { background:#f6f6f6; }
+    .section { margin-top:14px; font-weight:700; }
+    .small { color:#666; font-size:12px; margin-bottom:10px; }
+  </style>
+</head>
+<body>
+
+<div class="small">اضغط 🔊 للنطق داخل الصفحة (يعتمد على أصوات الجهاز/المتصفح).</div>
+
+<div class="section">جُمل التعارف</div>
+<div class="row"><div class="de">Hallo!</div><div class="ar">مرحباً</div><button onclick="speak('Hallo!')">🔊</button></div>
+<div class="row"><div class="de">Ich bin Mohamed</div><div class="ar">أنا محمد</div><button onclick="speak('Ich bin Mohamed')">🔊</button></div>
+<div class="row"><div class="de">Ich bin 20 Jahre alt</div><div class="ar">عمري 20 عامًا</div><button onclick="speak('Ich bin 20 Jahre alt')">🔊</button></div>
+<div class="row"><div class="de">Ich komme aus Ägypten</div><div class="ar">أنا من مصر</div><button onclick="speak('Ich komme aus Ägypten')">🔊</button></div>
+<div class="row"><div class="de">Ich wohne in Kairo</div><div class="ar">أنا أعيش في القاهرة</div><button onclick="speak('Ich wohne in Kairo')">🔊</button></div>
+
+<div class="section">أفراد العائلة (Die Verwandten)</div>
+<div class="row"><div class="de">Der Mann</div><div class="ar">الرجل</div><button onclick="speak('Der Mann')">🔊</button></div>
+<div class="row"><div class="de">Die Frau</div><div class="ar">المرأة</div><button onclick="speak('Die Frau')">🔊</button></div>
+<div class="row"><div class="de">Der Vater</div><div class="ar">الأب</div><button onclick="speak('Der Vater')">🔊</button></div>
+<div class="row"><div class="de">Die Mutter</div><div class="ar">الأم</div><button onclick="speak('Die Mutter')">🔊</button></div>
+<div class="row"><div class="de">Der Sohn</div><div class="ar">الابن</div><button onclick="speak('Der Sohn')">🔊</button></div>
+<div class="row"><div class="de">Die Tochter</div><div class="ar">الابنة</div><button onclick="speak('Die Tochter')">🔊</button></div>
+<div class="row"><div class="de">Das Kind</div><div class="ar">الطفل</div><button onclick="speak('Das Kind')">🔊</button></div>
+<div class="row"><div class="de">Die Schwester</div><div class="ar">الأخت</div><button onclick="speak('Die Schwester')">🔊</button></div>
+
+<div class="section">الأرقام (0–10)</div>
+<div class="row"><div class="de">null</div><div class="ar">0</div><button onclick="speak('null')">🔊</button></div>
+<div class="row"><div class="de">eins</div><div class="ar">1</div><button onclick="speak('eins')">🔊</button></div>
+<div class="row"><div class="de">zwei</div><div class="ar">2</div><button onclick="speak('zwei')">🔊</button></div>
+<div class="row"><div class="de">drei</div><div class="ar">3</div><button onclick="speak('drei')">🔊</button></div>
+<div class="row"><div class="de">vier</div><div class="ar">4</div><button onclick="speak('vier')">🔊</button></div>
+<div class="row"><div class="de">fünf</div><div class="ar">5</div><button onclick="speak('fünf')">🔊</button></div>
+<div class="row"><div class="de">sechs</div><div class="ar">6</div><button onclick="speak('sechs')">🔊</button></div>
+<div class="row"><div class="de">sieben</div><div class="ar">7</div><button onclick="speak('sieben')">🔊</button></div>
+<div class="row"><div class="de">acht</div><div class="ar">8</div><button onclick="speak('acht')">🔊</button></div>
+<div class="row"><div class="de">neun</div><div class="ar">9</div><button onclick="speak('neun')">🔊</button></div>
+<div class="row"><div class="de">zehn</div><div class="ar">10</div><button onclick="speak('zehn')">🔊</button></div>
+
+<div class="section">تصريف kommen</div>
+<div class="row"><div class="de">ich komme</div><div class="ar">أنا آتي</div><button onclick="speak('ich komme')">🔊</button></div>
+<div class="row"><div class="de">du kommst</div><div class="ar">أنت تأتي</div><button onclick="speak('du kommst')">🔊</button></div>
+<div class="row"><div class="de">er kommt</div><div class="ar">هو يأتي</div><button onclick="speak('er kommt')">🔊</button></div>
+<div class="row"><div class="de">sie kommt</div><div class="ar">هي تأتي</div><button onclick="speak('sie kommt')">🔊</button></div>
+<div class="row"><div class="de">es kommt</div><div class="ar">هو/هي (لغير العاقل) يأتي</div><button onclick="speak('es kommt')">🔊</button></div>
+<div class="row"><div class="de">wir kommen</div><div class="ar">نحن نأتي</div><button onclick="speak('wir kommen')">🔊</button></div>
+<div class="row"><div class="de">ihr kommt</div><div class="ar">أنتم تأتون</div><button onclick="speak('ihr kommt')">🔊</button></div>
+<div class="row"><div class="de">sie kommen</div><div class="ar">هم يأتون</div><button onclick="speak('sie kommen')">🔊</button></div>
+<div class="row"><div class="de">Sie kommen</div><div class="ar">حضرتك/حضرتكم (رسمي) تأتون</div><button onclick="speak('Sie kommen')">🔊</button></div>
+
+<script>
+  function pickGermanVoice() {
+    const voices = window.speechSynthesis.getVoices();
+    return voices.find(v => (v.lang || '').toLowerCase().startsWith('de')) || null;
+  }
+  function speak(text) {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'de-DE';
+    const v = pickGermanVoice();
+    if (v) u.voice = v;
+    u.rate = 0.95;
+    u.pitch = 1.0;
+    window.speechSynthesis.speak(u);
+  }
+  window.speechSynthesis.onvoiceschanged = () => {};
+</script>
+
+</body>
+</html>
